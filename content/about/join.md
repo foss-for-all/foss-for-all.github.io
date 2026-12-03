@@ -28,7 +28,7 @@ FOSS for All의 취지에 동감 하시고, 회원으로 가입하고 활발히 
 6. 정회원으로 합류 하시게 되면, 회비 납부를 등록하신 후(이미 등록 하신 경우 생략) 본격적으로 정회원으로 활동 하시게 됩니다.
 
 {{< cards cols="1" >}}
-  {{< card link="https://app.formbricks.com/s/cmclf8wa22xlrwy014bln3f6f" title="정회원 신청서 작성 및 제출" icon="link" >}}
+  {{< card link="https://app.formbricks.com/s/cmx7kk5me420s01ztwo2rckz2" title="정회원 신청서 작성 및 제출" icon="link" >}}
 {{< /cards >}}
 
 ## 회비 납부 등록하기
