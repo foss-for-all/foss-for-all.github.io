@@ -30,7 +30,7 @@ If you are able to participate actively in the organization's activities, we rec
 6. If you join as a full member, you will begin participating as a full member after registering your dues payment, unless you have already done so.
 
 {{< cards cols="1" >}}
-  {{< card link="https://app.formbricks.com/s/cmclf8wa22xlrwy014bln3f6f" title="Fill Out and Submit the Full Membership Application" icon="link" >}}
+  {{< card link="https://app.formbricks.com/s/cmx7kk5me420s01ztwo2rckz2" title="Fill Out and Submit the Full Membership Application" icon="link" >}}
 {{< /cards >}}
 
 ## Register Dues Payment
